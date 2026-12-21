@@ -1,0 +1,4 @@
+Model,Validation Accuracy
+PyTorch MLP,0.9736842105263158
+Reloaded MLP,0.9736842105263158
+Logistic Regression,0.9824561403508771

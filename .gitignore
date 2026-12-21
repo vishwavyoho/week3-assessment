@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+data/glove50.txt
+data/glove50.gz
+models/checkpoints/
+models/distilbert_ticket_model/

@@ -1,0 +1,2 @@
+Model,Accuracy,Macro F1,Training Time,Inference Time
+TF-IDF + Logistic Regression,1.0,1.0,0.06481599994003773,0.002590700052678585
